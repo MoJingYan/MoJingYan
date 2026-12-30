@@ -17,7 +17,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![Dusai's GitHub stats](https://github-readme-stats.vercel.app/api?username=MoJingYan)
 </br>
 ![](https://img.shields.io/badge/Vue-Vue2%2F3%20-green)
 ![](https://img.shields.io/badge/Javascript-Es6%20-orange)
